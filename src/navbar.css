@@ -1,0 +1,104 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.l1{
+    font-size: 30px;
+    color: #ffffff;
+    margin-right: 50px;
+    font-weight: bold;
+}
+.l1{
+      color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 400;
+  position: relative;
+  transition: 0.3s ease;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  
+}
+
+/* Top navigation container */
+.topbar {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+
+      height: 600px;
+    background-image: url(bgimg.jpeg);
+}
+
+/* Navbar */
+.navbar {
+  width: 90%;
+  max-width: 1350px;
+  height: 90px;
+  margin: auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  
+}
+
+/* Navigation links */
+.navlinks {
+  display: flex;
+  align-items: center;
+  gap: 55px;
+}
+
+.navlinks a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 400;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+/* Hover effect */
+.navlinks a:hover {
+  color: #f4bd75;
+}
+
+
+
+/* Plan trip button */
+.plantrip {
+  padding: 14px 28px;
+
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 50px;
+
+  background: transparent;
+  color: white;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Button hover */
+.plantrip:hover {
+  background: #f4bd75;
+  color: #111820;
+  border-color: #f4bd75;
+  transform: translateY(-2px);
+}
